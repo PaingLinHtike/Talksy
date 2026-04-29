@@ -1,0 +1,7 @@
+<resources>
+    <color name="launcher_background">#F2E7D8</color>
+    <color name="launcher_foreground">#FFFDF9</color>
+    <color name="launcher_accent">#7FB3C8</color>
+    <color name="launcher_frame">#163A5F</color>
+    <color name="launcher_spark">#E19A62</color>
+</resources>
